@@ -2330,5 +2330,14 @@
     "lng": -76.9617129
   },
   "1823 29th St  (Backyard), Washington, DC": null,
-  "1925 N Capitol St (Alley behind house), Washington, DC": null
+  "1925 N Capitol St (Alley behind house), Washington, DC": null,
+  "4109 13th Pl, Washington, DC": {
+    "lat": 38.9400792,
+    "lng": -76.9868728
+  },
+  "Lee St NE &amp; 48th St NE, Washington, DC": null,
+  "2727 Fairlawn Avenue SE, Washington, DC": {
+    "lat": 38.8755776,
+    "lng": -76.9683898
+  }
 }
