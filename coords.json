@@ -2339,5 +2339,21 @@
   "2727 Fairlawn Avenue SE, Washington, DC": {
     "lat": 38.8755776,
     "lng": -76.9683898
+  },
+  "27 47th Street SE, Washington, DC": {
+    "lat": 38.8889913,
+    "lng": -76.9340995
+  },
+  "422 1st Street SE Washington, 20003, Washington, DC": {
+    "lat": 38.8842323,
+    "lng": -77.0055923
+  },
+  "1341 Riggs Street NW Washington, 20009, Washington, DC": {
+    "lat": 38.9134727,
+    "lng": -77.0313106
+  },
+  "3592 S St SW, Washington, DC": {
+    "lat": 38.8682512,
+    "lng": -77.0101793
   }
 }
