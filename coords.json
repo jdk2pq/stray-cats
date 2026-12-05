@@ -2357,5 +2357,17 @@
     "lng": -77.0101793
   },
   "3138 Staton Road SE, Washington, DC": null,
-  "Takoma Metro Station, Washington, DC": null
+  "Takoma Metro Station, Washington, DC": null,
+  "813 Randolph St NW, Washington, DC": {
+    "lat": 38.9388706,
+    "lng": -77.0236843
+  },
+  "811 Jefferson St NW, Washington, DC": {
+    "lat": 38.955446,
+    "lng": -77.024591
+  },
+  "401 37th ST SE, Washington, DC": {
+    "lat": 38.884697,
+    "lng": -76.9525
+  }
 }
