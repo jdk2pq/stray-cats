@@ -2394,5 +2394,13 @@
   "3560 Texas Avenue SE, Washington, DC": {
     "lat": 38.8698214,
     "lng": -76.9528204
+  },
+  "1438 Minnesota Avenue SE Washington, 20020, Washington, DC": {
+    "lat": 38.8673671,
+    "lng": -76.9834606
+  },
+  "1606 U Street SE Washington, 20020, Washington, DC": {
+    "lat": 38.8654294,
+    "lng": -76.9817952
   }
 }
