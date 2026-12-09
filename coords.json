@@ -2402,5 +2402,13 @@
   "1606 U Street SE Washington, 20020, Washington, DC": {
     "lat": 38.8654294,
     "lng": -76.9817952
+  },
+  "2nd St + E St SE, Washington, DC": {
+    "lat": 38.8950982,
+    "lng": -77.0363849
+  },
+  "1233 16th St NE, Washington, DC": {
+    "lat": 38.9063013,
+    "lng": -76.9802164
   }
 }
