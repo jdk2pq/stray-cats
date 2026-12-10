@@ -2410,5 +2410,10 @@
   "1233 16th St NE, Washington, DC": {
     "lat": 38.9063013,
     "lng": -76.9802164
-  }
+  },
+  "4421 6th place NE": {
+    "lat": 38.9436028,
+    "lng": -76.9972774
+  },
+  "Green St SE + Galen St SE, Washington, DC": null
 }
