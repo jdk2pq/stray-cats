@@ -2428,5 +2428,13 @@
   "1728 W St SE, Washington, DC": {
     "lat": 38.8629116,
     "lng": -76.9796077
+  },
+  "1318 45th Street NE, Washington, DC": {
+    "lat": 38.9110638,
+    "lng": -76.9372844
+  },
+  "4304 Alabama Ave SE, Washington, DC": {
+    "lat": 38.8730794,
+    "lng": -76.9377139
   }
 }
