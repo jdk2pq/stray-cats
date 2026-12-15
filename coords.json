@@ -2415,8 +2415,14 @@
     "lat": 38.9436028,
     "lng": -76.9972774
   },
-  "Green St SE + Galen St SE, Washington, DC": null,
-  "1711 Willard St backyard, Washington, DC": null,
+  "Green St SE + Galen St SE, Washington, DC": {
+    "lat": 38.8626266,
+    "lng": -76.9818007
+  },
+  "1711 Willard St backyard, Washington, DC": {
+    "lat": 38.91644549999999,
+    "lng": -77.0389514
+  },
   "7 Dc Village LN, Washington, DC": {
     "lat": 38.8150318,
     "lng": -77.0134612
