@@ -28762,7 +28762,7 @@
     "size": "Large",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-11-09"
   },
   "62046171": {
@@ -28786,7 +28786,7 @@
     "size": "Large",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-11-09"
   },
   "62049272": {
@@ -30690,7 +30690,7 @@
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-04"
   },
   "62170073": {
@@ -30714,7 +30714,7 @@
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-04"
   },
   "62171985": {
@@ -30723,7 +30723,7 @@
     "breed": "Domestic Shorthair",
     "breedSec": "Mix",
     "sex": "M",
-    "ageMonths": 4,
+    "ageMonths": 5,
     "foundDate": "2026-12-03",
     "foundAddr": "Takoma Metro Station",
     "city": "Washington",
@@ -30738,7 +30738,7 @@
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-04"
   },
   "62178561": {
@@ -30762,7 +30762,7 @@
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-05"
   },
   "62178565": {
@@ -30786,7 +30786,7 @@
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-05"
   },
   "62178569": {
@@ -30810,7 +30810,7 @@
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-05"
   },
   "62178575": {
@@ -30834,7 +30834,7 @@
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-05"
   },
   "62178584": {
@@ -30858,7 +30858,7 @@
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-05"
   },
   "62178592": {
@@ -30882,7 +30882,7 @@
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-05"
   },
   "62184079": {
@@ -30892,12 +30892,12 @@
     "breedSec": "Mix",
     "sex": "U",
     "ageMonths": 0,
-    "foundDate": "2026-12-13",
+    "foundDate": "2026-12-14",
     "foundAddr": "3560 Texas Avenue SE",
     "city": "Washington",
     "state": "DC",
-    "fullAddr": "3560 Texas Avenue SE, Washington, DC",
-    "location": "Released",
+    "fullAddr": "3560 Texas Avenue SE",
+    "location": "DC - Community Cats",
     "color": "Black",
     "colorSec": "White",
     "jurisdiction": "Washington, D.C. - SE",
@@ -30917,7 +30917,7 @@
       "note": "Same-day same-address adult female. Inferred, not confirmed."
     },
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-07"
   },
   "62189405": {
@@ -30941,7 +30941,7 @@
     "size": "Medium",
     "possibleMother": null,
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-08"
   },
   "62190702": {
@@ -30965,7 +30965,7 @@
     "size": "Medium",
     "possibleMother": null,
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-08"
   },
   "62192785": {
@@ -30989,7 +30989,7 @@
     "size": "Medium",
     "possibleMother": null,
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-10"
   },
   "62192792": {
@@ -31013,7 +31013,7 @@
     "size": "Medium",
     "possibleMother": null,
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-10"
   },
   "62193316": {
@@ -31037,15 +31037,15 @@
     "size": "Medium",
     "possibleMother": null,
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-09"
   },
   "62199423": {
     "id": "62199423",
-    "name": "Clawdia",
+    "name": "Clawd",
     "breed": "Domestic Shorthair",
     "breedSec": "Mix",
-    "sex": "F",
+    "sex": "M",
     "ageMonths": 0,
     "foundDate": "2026-12-09",
     "foundAddr": "1233 16th St NE",
@@ -31056,12 +31056,12 @@
     "color": "Grey",
     "colorSec": "White",
     "jurisdiction": "Washington, D.C. - NE",
-    "spayedNeutered": "No",
+    "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/3ca724cf-6181-4481-b2a6-b17fd536781f.jpg",
     "size": "Large",
     "possibleMother": null,
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-09"
   },
   "62212296": {
@@ -31076,7 +31076,7 @@
     "city": "Washington",
     "state": "DC",
     "fullAddr": "1711 Willard St backyard, Washington, DC",
-    "location": "DC - Stray Cat",
+    "location": "Released",
     "color": "Black",
     "colorSec": "White",
     "jurisdiction": "Washington, D.C. - NW",
@@ -31096,7 +31096,7 @@
       "note": "Same-day same-address adult female. Inferred, not confirmed."
     },
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-11"
   },
   "62212526": {
@@ -31120,7 +31120,7 @@
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-11"
   },
   "62215273": {
@@ -31144,7 +31144,7 @@
     "size": "Medium",
     "possibleMother": null,
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-12"
   },
   "62219258": {
@@ -31159,7 +31159,7 @@
     "city": "Washington",
     "state": "DC",
     "fullAddr": "3560 Texas Avenue SE, Washington, DC",
-    "location": "DC - Community Cats",
+    "location": "Released",
     "color": "Black",
     "colorSec": "White",
     "jurisdiction": "Washington, D.C. - SE",
@@ -31168,7 +31168,7 @@
     "size": "Medium",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-13"
   },
   "62219483": {
@@ -31187,12 +31187,12 @@
     "color": "Black",
     "colorSec": "White",
     "jurisdiction": "Washington, D.C. - SE",
-    "spayedNeutered": "No",
+    "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/d383c176-ee05-4ed3-8e4d-4176f19d635b.jpg",
     "size": "Medium",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-13"
   },
   "62220137": {
@@ -31216,7 +31216,7 @@
     "size": "Medium",
     "possibleMother": null,
     "noAgeProvided": true,
-    "lastSeenDate": "2026-12-15",
+    "lastSeenDate": "2026-12-16",
     "firstSeenDate": "2026-12-15"
   },
   "62222235": {
@@ -31235,12 +31235,84 @@
     "color": "Buff",
     "colorSec": "",
     "jurisdiction": "Washington, D.C. - SE",
+    "spayedNeutered": "Yes",
+    "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
+    "size": "Small",
+    "possibleMother": null,
+    "noAgeProvided": false,
+    "lastSeenDate": "2026-12-16",
+    "firstSeenDate": "2026-12-15"
+  },
+  "62227590": {
+    "id": "62227590",
+    "name": "Cecil",
+    "breed": "Domestic Longhair",
+    "breedSec": "Mix",
+    "sex": "M",
+    "ageMonths": 1,
+    "foundDate": "2026-12-15",
+    "foundAddr": "Eads St NE",
+    "city": "Washington",
+    "state": "DC",
+    "fullAddr": "Eads St NE, Washington, DC",
+    "location": "DC - Foster Home",
+    "color": "Orange",
+    "colorSec": "",
+    "jurisdiction": "Washington, D.C. - NE",
     "spayedNeutered": "No",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "size": "Small",
     "possibleMother": null,
     "noAgeProvided": false,
-    "lastSeenDate": "2026-12-15",
-    "firstSeenDate": "2026-12-15"
+    "lastSeenDate": "2026-12-16",
+    "firstSeenDate": "2026-12-16"
+  },
+  "62228329": {
+    "id": "62228329",
+    "name": "Luke Cage",
+    "breed": "Domestic Shorthair",
+    "breedSec": "Mix",
+    "sex": "M",
+    "ageMonths": 5,
+    "foundDate": "2026-12-15",
+    "foundAddr": "15th St NW / Girard St NW",
+    "city": "Washington",
+    "state": "DC",
+    "fullAddr": "15th St NW / Girard St NW, Washington, DC",
+    "location": "DC - Stray Cat",
+    "color": "Brown",
+    "colorSec": "",
+    "jurisdiction": "Washington, D.C. - NW",
+    "spayedNeutered": "No",
+    "photo": "https://g.petango.com/photos/2620/200a691c-ded5-4058-87dc-49fcb0c5371e.jpg",
+    "size": "Small",
+    "possibleMother": null,
+    "noAgeProvided": false,
+    "lastSeenDate": "2026-12-16",
+    "firstSeenDate": "2026-12-16"
+  },
+  "62229820": {
+    "id": "62229820",
+    "name": "Simmy",
+    "breed": "Domestic Shorthair",
+    "breedSec": "Mix",
+    "sex": "M",
+    "ageMonths": 0,
+    "foundDate": "2026-12-15",
+    "foundAddr": "3343 Highwood Place SE (Backyard)",
+    "city": "Washington",
+    "state": "DC",
+    "fullAddr": "3343 Highwood Place SE (Backyard), Washington, DC",
+    "location": "DC - Surrender",
+    "color": "Brown",
+    "colorSec": "White",
+    "jurisdiction": "Washington, D.C. - SE",
+    "spayedNeutered": "No",
+    "photo": "https://g.petango.com/photos/2620/ed2ce119-9be6-43f4-930b-33727f56ca17.jpg",
+    "size": "Medium",
+    "possibleMother": null,
+    "noAgeProvided": true,
+    "lastSeenDate": "2026-12-16",
+    "firstSeenDate": "2026-12-16"
   }
 }

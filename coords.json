@@ -2442,5 +2442,15 @@
   "4304 Alabama Ave SE, Washington, DC": {
     "lat": 38.8730794,
     "lng": -76.9377139
-  }
+  },
+  "3560 Texas Avenue SE": {
+    "lat": 38.8698214,
+    "lng": -76.9528204
+  },
+  "Eads St NE, Washington, DC": {
+    "lat": 38.8958175,
+    "lng": -76.9184481
+  },
+  "15th St NW / Girard St NW, Washington, DC": null,
+  "3343 Highwood Place SE (Backyard), Washington, DC": null
 }
