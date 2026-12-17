@@ -39,7 +39,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/9fa770b4-b387-4099-a928-1b2101db65f3.jpg",
     "firstSeenDate": "2026-12-10",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "58743878": {
     "id": "58743878",
@@ -145,6 +145,27 @@
     "photo": "https://g.petango.com/photos/2620/a1377097-82cd-4c0e-8a3e-7a72a8c02ce8.jpg",
     "firstSeenDate": "2026-04-22",
     "lastSeenDate": "2026-05-01"
+  },
+  "59756463": {
+    "id": "59756463",
+    "name": "Mom Bass",
+    "breed": "Domestic Shorthair",
+    "breedSec": "Mix",
+    "sex": "F",
+    "ageMonths": 37,
+    "foundDate": "2026-12-16",
+    "foundAddr": "426 Orange St SE",
+    "city": "Washington",
+    "state": "DC",
+    "fullAddr": "426 Orange St SE, Washington, DC",
+    "location": "DC - Stray Cat",
+    "color": "Brown",
+    "colorSec": "",
+    "jurisdiction": "Washington, D.C. - SE",
+    "spayedNeutered": "No",
+    "photo": "https://g.petango.com/photos/2620/cbdf1d71-e977-4123-a527-c7d276b941cd.jpg",
+    "firstSeenDate": "2026-12-17",
+    "lastSeenDate": "2026-12-17"
   },
   "59786734": {
     "id": "59786734",
@@ -31014,7 +31035,7 @@
     "spayedNeutered": "No",
     "photo": "https://g.petango.com/photos/2620/d2f80973-98ab-4d42-8ebd-4a1041d7e7fc.jpg",
     "firstSeenDate": "2026-12-05",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62178561": {
     "id": "62178561",
@@ -31035,7 +31056,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-05",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62178565": {
     "id": "62178565",
@@ -31056,7 +31077,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/dd2c8ee5-5ab4-4ce2-ba62-d4228d83b870.jpg",
     "firstSeenDate": "2026-12-05",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62178569": {
     "id": "62178569",
@@ -31077,7 +31098,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/d25ffc62-1947-4a14-9812-64559aaac555.jpg",
     "firstSeenDate": "2026-12-05",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62178575": {
     "id": "62178575",
@@ -31098,7 +31119,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/72875c1b-eb53-420f-a7b6-dc590ab13b5f.jpg",
     "firstSeenDate": "2026-12-05",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62178584": {
     "id": "62178584",
@@ -31119,7 +31140,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-05",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62178592": {
     "id": "62178592",
@@ -31140,7 +31161,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-05",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62183386": {
     "id": "62183386",
@@ -31161,7 +31182,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/e48e0ebd-c13c-46e5-8c4e-8bb8d3828e67.jpg",
     "firstSeenDate": "2026-12-07",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62184068": {
     "id": "62184068",
@@ -31182,7 +31203,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/ed157a89-1a5c-4d0f-9af3-b192cf43949c.jpg",
     "firstSeenDate": "2026-12-07",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62184079": {
     "id": "62184079",
@@ -31224,7 +31245,7 @@
     "spayedNeutered": "No",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-08",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62190702": {
     "id": "62190702",
@@ -31245,7 +31266,7 @@
     "spayedNeutered": "No",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-08",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62192785": {
     "id": "62192785",
@@ -31266,7 +31287,7 @@
     "spayedNeutered": "No",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-10",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62192792": {
     "id": "62192792",
@@ -31287,7 +31308,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-10",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62193316": {
     "id": "62193316",
@@ -31308,7 +31329,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-09",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62199423": {
     "id": "62199423",
@@ -31329,7 +31350,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/3ca724cf-6181-4481-b2a6-b17fd536781f.jpg",
     "firstSeenDate": "2026-12-09",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62203516": {
     "id": "62203516",
@@ -31348,9 +31369,9 @@
     "colorSec": "",
     "jurisdiction": "Washington, D.C. - NW",
     "spayedNeutered": "Yes",
-    "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
+    "photo": "https://g.petango.com/photos/2620/e479426d-2fed-44a9-b6cd-d7b7d7ffca14.jpg",
     "firstSeenDate": "2026-12-10",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62212144": {
     "id": "62212144",
@@ -31371,7 +31392,7 @@
     "spayedNeutered": "No",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-11",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62212296": {
     "id": "62212296",
@@ -31392,7 +31413,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/c033c7d0-7b0c-4bdf-8ccf-7cf836a211b5.jpg",
     "firstSeenDate": "2026-12-11",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62212309": {
     "id": "62212309",
@@ -31413,7 +31434,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/4c46e058-62e6-443b-850e-24b02f366b7b.jpg",
     "firstSeenDate": "2026-12-11",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62212526": {
     "id": "62212526",
@@ -31434,7 +31455,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/580683f2-e671-4d94-9663-039ce28b967e.jpg",
     "firstSeenDate": "2026-12-11",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62214961": {
     "id": "62214961",
@@ -31453,9 +31474,9 @@
     "colorSec": "White",
     "jurisdiction": "Washington, D.C. - SE",
     "spayedNeutered": "Yes",
-    "photo": "https://g.petango.com/photos/2620/49955ad9-6472-4057-bb48-3d41003901ba.jpg",
+    "photo": "https://g.petango.com/photos/2620/3448004f-502a-450d-bdad-71f45983b691.jpg",
     "firstSeenDate": "2026-12-12",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62215273": {
     "id": "62215273",
@@ -31476,7 +31497,7 @@
     "spayedNeutered": "No",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-12",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62216372": {
     "id": "62216372",
@@ -31497,7 +31518,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/1571a000-04bd-4ecc-a0fc-0900248c19e6.jpg",
     "firstSeenDate": "2026-12-12",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62219258": {
     "id": "62219258",
@@ -31518,7 +31539,7 @@
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/photos/2620/55336b5e-b2f3-497a-a46f-e6cadb4a47ba.jpg",
     "firstSeenDate": "2026-12-13",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62219483": {
     "id": "62219483",
@@ -31537,9 +31558,9 @@
     "colorSec": "White",
     "jurisdiction": "Washington, D.C. - SE",
     "spayedNeutered": "Yes",
-    "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
+    "photo": "https://g.petango.com/photos/2620/cb1c6964-ab13-47fb-9fd9-9c05f6e9dd6b.jpg",
     "firstSeenDate": "2026-12-13",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62220137": {
     "id": "62220137",
@@ -31553,14 +31574,14 @@
     "city": "Washington",
     "state": "DC",
     "fullAddr": "1318 45th Street NE, Washington, DC",
-    "location": "DC - Community Cats",
+    "location": "DC - Stray Cat",
     "color": "Grey",
     "colorSec": "",
     "jurisdiction": "Washington, D.C. - NE",
     "spayedNeutered": "Yes",
-    "photo": "https://g.petango.com/photos/2620/f002e187-2a04-4cbb-8413-31e3e4572681.jpg",
+    "photo": "https://g.petango.com/photos/2620/66d77856-7fa0-4499-af99-1c2339249d69.jpg",
     "firstSeenDate": "2026-12-15",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62220209": {
     "id": "62220209",
@@ -31579,9 +31600,9 @@
     "colorSec": "Tan",
     "jurisdiction": "Washington, D.C. - NW",
     "spayedNeutered": "No",
-    "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
+    "photo": "https://g.petango.com/photos/2620/a76d328a-7182-447b-961e-8968d0ba4ec6.jpg",
     "firstSeenDate": "2026-12-15",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62222235": {
     "id": "62222235",
@@ -31595,14 +31616,14 @@
     "city": "Washington",
     "state": "DC",
     "fullAddr": "4304 Alabama Ave SE, Washington, DC",
-    "location": "DC - Stray Cat",
+    "location": "Released",
     "color": "Buff",
     "colorSec": "",
     "jurisdiction": "Washington, D.C. - SE",
     "spayedNeutered": "Yes",
     "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
     "firstSeenDate": "2026-12-15",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62227590": {
     "id": "62227590",
@@ -31620,10 +31641,10 @@
     "color": "Orange",
     "colorSec": "",
     "jurisdiction": "Washington, D.C. - NE",
-    "spayedNeutered": "No",
-    "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
+    "spayedNeutered": "Yes",
+    "photo": "https://g.petango.com/photos/2620/30481780-a4c2-4d05-bd4c-af230a63d497.jpg",
     "firstSeenDate": "2026-12-16",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62228329": {
     "id": "62228329",
@@ -31641,10 +31662,10 @@
     "color": "Brown",
     "colorSec": "",
     "jurisdiction": "Washington, D.C. - NW",
-    "spayedNeutered": "No",
-    "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
+    "spayedNeutered": "Yes",
+    "photo": "https://g.petango.com/photos/2620/a4ec7bbc-7a3d-491f-8a1c-bad4b70d939f.jpg",
     "firstSeenDate": "2026-12-16",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
   },
   "62229820": {
     "id": "62229820",
@@ -31663,8 +31684,113 @@
     "colorSec": "White",
     "jurisdiction": "Washington, D.C. - SE",
     "spayedNeutered": "No",
-    "photo": "https://g.petango.com/photos/2620/ed2ce119-9be6-43f4-930b-33727f56ca17.jpg",
+    "photo": "https://g.petango.com/photos/2620/0e7067c0-f353-470f-a4ec-5212e3514a92.jpg",
     "firstSeenDate": "2026-12-16",
-    "lastSeenDate": "2026-12-16"
+    "lastSeenDate": "2026-12-17"
+  },
+  "62234117": {
+    "id": "62234117",
+    "name": "Karma",
+    "breed": "Domestic Shorthair",
+    "breedSec": "Mix",
+    "sex": "U",
+    "ageMonths": 0,
+    "foundDate": "2026-12-16",
+    "foundAddr": "1706 T Street SE",
+    "city": "Washington",
+    "state": "DC",
+    "fullAddr": "1706 T Street SE, Washington, DC",
+    "location": "DC - Community Cats",
+    "color": "Black",
+    "colorSec": "",
+    "jurisdiction": "Washington, D.C. - SE",
+    "spayedNeutered": "No",
+    "photo": "https://g.petango.com/photos/2620/82494cb9-94b2-489c-b0b5-f63c17431a1c.jpg",
+    "firstSeenDate": "2026-12-17",
+    "lastSeenDate": "2026-12-17"
+  },
+  "62234846": {
+    "id": "62234846",
+    "name": "Espresso",
+    "breed": "Domestic Shorthair",
+    "breedSec": "Mix",
+    "sex": "F",
+    "ageMonths": 0,
+    "foundDate": "2026-12-16",
+    "foundAddr": "15th + E st SE",
+    "city": "Washington",
+    "state": "DC",
+    "fullAddr": "15th + E st SE, Washington, DC",
+    "location": "DC - Surrender",
+    "color": "Black",
+    "colorSec": "White",
+    "jurisdiction": "Washington, D.C. - SE",
+    "spayedNeutered": "No",
+    "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
+    "firstSeenDate": "2026-12-17",
+    "lastSeenDate": "2026-12-17"
+  },
+  "62234864": {
+    "id": "62234864",
+    "name": "Latte",
+    "breed": "Domestic Shorthair",
+    "breedSec": "Mix",
+    "sex": "U",
+    "ageMonths": 0,
+    "foundDate": "2026-12-16",
+    "foundAddr": "15th + E st SE",
+    "city": "Washington",
+    "state": "DC",
+    "fullAddr": "15th + E st SE, Washington, DC",
+    "location": "DC - Surrender",
+    "color": "Black",
+    "colorSec": "White",
+    "jurisdiction": "Washington, D.C. - SE",
+    "spayedNeutered": "No",
+    "photo": "https://g.petango.com/shared/Photo-Not-Available-cat.gif",
+    "firstSeenDate": "2026-12-17",
+    "lastSeenDate": "2026-12-17"
+  },
+  "62235278": {
+    "id": "62235278",
+    "name": "Luck",
+    "breed": "Domestic Medium Hair",
+    "breedSec": "Mix",
+    "sex": "U",
+    "ageMonths": 0,
+    "foundDate": "2026-12-16",
+    "foundAddr": "1706 T Street SE",
+    "city": "Washington",
+    "state": "DC",
+    "fullAddr": "1706 T Street SE, Washington, DC",
+    "location": "DC - Community Cats",
+    "color": "Brown",
+    "colorSec": "White",
+    "jurisdiction": "Washington, D.C. - SE",
+    "spayedNeutered": "No",
+    "photo": "https://g.petango.com/photos/2620/290d082e-e98b-438b-a38d-740448452a7c.jpg",
+    "firstSeenDate": "2026-12-17",
+    "lastSeenDate": "2026-12-17"
+  },
+  "62237336": {
+    "id": "62237336",
+    "name": "Sprinkles",
+    "breed": "Domestic Shorthair",
+    "breedSec": "Mix",
+    "sex": "F",
+    "ageMonths": 0,
+    "foundDate": "2026-12-16",
+    "foundAddr": "125 Ust",
+    "city": "Washington",
+    "state": "DC",
+    "fullAddr": "125 Ust, Washington, DC",
+    "location": "DC - Surrender",
+    "color": "Black",
+    "colorSec": "",
+    "jurisdiction": "Washington, D.C. - NW",
+    "spayedNeutered": "No",
+    "photo": "https://g.petango.com/photos/2620/926ecabb-a47f-4959-abe4-b528c3ed00fb.jpg",
+    "firstSeenDate": "2026-12-17",
+    "lastSeenDate": "2026-12-17"
   }
 }

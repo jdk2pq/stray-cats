@@ -2452,5 +2452,11 @@
     "lng": -76.9184481
   },
   "15th St NW / Girard St NW, Washington, DC": null,
-  "3343 Highwood Place SE (Backyard), Washington, DC": null
+  "3343 Highwood Place SE (Backyard), Washington, DC": null,
+  "1706 T Street SE, Washington, DC": {
+    "lat": 38.8674205,
+    "lng": -76.9802686
+  },
+  "15th + E st SE, Washington, DC": null,
+  "125 Ust, Washington, DC": null
 }
