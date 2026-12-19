@@ -2470,5 +2470,18 @@
   "3309 E Street SE Washington, 20019, Washington, DC": {
     "lat": 38.8826413,
     "lng": -76.9592484
+  },
+  "Grant/Minnesota Ave Alley NE, Washington, DC": null,
+  "1700 Columbia Road NW, Washington, DC": {
+    "lat": 38.9245774,
+    "lng": -77.03935
+  },
+  "629 Longfellow St NW, Washington, DC": {
+    "lat": 38.9576377,
+    "lng": -77.0218767
+  },
+  "Westover Ave SW, Washington, DC": {
+    "lat": 38.8373825,
+    "lng": -77.0111063
   }
 }
