@@ -2484,5 +2484,13 @@
     "lat": 38.8373825,
     "lng": -77.0111063
   },
-  "1331 Guethlers Ct SE, Washington, DC": null
+  "1331 Guethlers Ct SE, Washington, DC": null,
+  "1115 12th st, Washington, DC": {
+    "lat": 38.904613,
+    "lng": -77.027853
+  },
+  "2220 13th ST, Washington, DC": {
+    "lat": 38.8639513,
+    "lng": -76.9877271
+  }
 }
