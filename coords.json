@@ -2492,5 +2492,30 @@
   "2220 13th ST, Washington, DC": {
     "lat": 38.8639513,
     "lng": -76.9877271
+  },
+  "1223 Savannah Place SE, Washington, DC": {
+    "lat": 38.8435872,
+    "lng": -76.9894587
+  },
+  "1115 12th St NW, Washington, DC": {
+    "lat": 38.904613,
+    "lng": -77.027853
+  },
+  "Anacostia Park 1900 Anacostia Dr, Washington, DC, Washington, DC": {
+    "lat": 38.8733578,
+    "lng": -76.9834023
+  },
+  "Fort Stevens Dr NW, Washington, DC": {
+    "lat": 38.9646603,
+    "lng": -77.0358794
+  },
+  "1315 Missouri St NW, Washington, DC": null,
+  "625 Longfellow St NW, Washington, DC": {
+    "lat": 38.9576414,
+    "lng": -77.0217511
+  },
+  "828 Barnaby Street SE, Washington, DC": {
+    "lat": 38.8312826,
+    "lng": -76.9926371
   }
 }
