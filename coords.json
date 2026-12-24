@@ -2517,5 +2517,17 @@
   "828 Barnaby Street SE, Washington, DC": {
     "lat": 38.8312826,
     "lng": -76.9926371
+  },
+  "231 Oglethorpe Street NE, Washington, DC": {
+    "lat": 38.9610412,
+    "lng": -77.0037869
+  },
+  "Rock Creek Park, Washington, DC": {
+    "lat": 38.9618531,
+    "lng": -77.0457383
+  },
+  "100 Florida Ave NE, Washington, DC": {
+    "lat": 38.9088955,
+    "lng": -77.0037631
   }
 }
