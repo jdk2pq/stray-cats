@@ -2451,14 +2451,26 @@
     "lat": 38.8958175,
     "lng": -76.9184481
   },
-  "15th St NW / Girard St NW, Washington, DC": null,
-  "3343 Highwood Place SE (Backyard), Washington, DC": null,
+  "15th St NW / Girard St NW, Washington, DC": {
+    "lat": 38.9253362,
+    "lng": -77.035431
+  },
+  "3343 Highwood Place SE (Backyard), Washington, DC": {
+    "lat": 38.8689069,
+    "lng": -76.95590109999999
+  },
   "1706 T Street SE, Washington, DC": {
     "lat": 38.8674205,
     "lng": -76.9802686
   },
-  "15th + E st SE, Washington, DC": null,
-  "125 Ust, Washington, DC": null,
+  "15th + E st SE, Washington, DC": {
+    "lat": 38.8828507,
+    "lng": -76.9626349
+  },
+  "125 Ust, Washington, DC": {
+    "lat": 38.9172045,
+    "lng": -77.0130515
+  },
   "1653 38th Street SE, Washington, DC": {
     "lat": 38.8690359,
     "lng": -76.9523295
@@ -2471,7 +2483,10 @@
     "lat": 38.8826413,
     "lng": -76.9592484
   },
-  "Grant/Minnesota Ave Alley NE, Washington, DC": null,
+  "Grant/Minnesota Ave Alley NE, Washington, DC": {
+    "lat": 38.8984032,
+    "lng": -76.9465818
+  },
   "1700 Columbia Road NW, Washington, DC": {
     "lat": 38.9245774,
     "lng": -77.03935
@@ -2484,7 +2499,10 @@
     "lat": 38.8373825,
     "lng": -77.0111063
   },
-  "1331 Guethlers Ct SE, Washington, DC": null,
+  "1331 Guethlers Ct SE, Washington, DC": {
+    "lat": 38.8881693,
+    "lng": -77.0071073
+  },
   "1115 12th st, Washington, DC": {
     "lat": 38.904613,
     "lng": -77.027853
@@ -2509,7 +2527,10 @@
     "lat": 38.9646603,
     "lng": -77.0358794
   },
-  "1315 Missouri St NW, Washington, DC": null,
+  "1315 Missouri St NW, Washington, DC": {
+    "lat": 38.9618683,
+    "lng": -77.0304515
+  },
   "625 Longfellow St NW, Washington, DC": {
     "lat": 38.9576414,
     "lng": -77.0217511
