@@ -2550,5 +2550,13 @@
   "100 Florida Ave NE, Washington, DC": {
     "lat": 38.9088955,
     "lng": -77.0037631
+  },
+  "308 34th st SE, Washington, DC": {
+    "lat": 38.8855665,
+    "lng": -76.9572699
+  },
+  "1370 Peabody St NW, Washington, DC": {
+    "lat": 38.9629387,
+    "lng": -77.0328299
   }
 }
