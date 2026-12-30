@@ -2558,5 +2558,25 @@
   "1370 Peabody St NW, Washington, DC": {
     "lat": 38.9629387,
     "lng": -77.0328299
+  },
+  "1706 T Street SE Washington, 20020, Washington, DC": {
+    "lat": 38.8674205,
+    "lng": -76.9802686
+  },
+  "4665 Blue plains Drive SW, Washington, DC": {
+    "lat": 38.8162695,
+    "lng": -77.0166183
+  },
+  "600 4th ST SW, Washington, DC": {
+    "lat": 38.882174,
+    "lng": -77.017457
+  },
+  "2336 Elvans Rd SE, Washington, DC": {
+    "lat": 38.8546989,
+    "lng": -76.9845449
+  },
+  "1446 W ST SE, Washington, DC": {
+    "lat": 38.8641116,
+    "lng": -76.9849428
   }
 }
