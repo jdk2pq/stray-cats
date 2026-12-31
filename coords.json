@@ -2578,5 +2578,17 @@
   "1446 W ST SE, Washington, DC": {
     "lat": 38.8641116,
     "lng": -76.9849428
+  },
+  "T street Se": {
+    "lat": 38.867267,
+    "lng": -76.9808063
+  },
+  "1706 T street SE, Washington, DC": {
+    "lat": 38.8674205,
+    "lng": -76.9802686
+  },
+  "3004 South Dakota Avenue NE, Washington, DC": {
+    "lat": 38.9280619,
+    "lng": -76.9685891
   }
 }
