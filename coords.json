@@ -2590,5 +2590,14 @@
   "3004 South Dakota Avenue NE, Washington, DC": {
     "lat": 38.9280619,
     "lng": -76.9685891
+  },
+  "Wheeler Rd SE, Washington, DC": {
+    "lat": 38.8428931,
+    "lng": -76.9940827
+  },
+  "1369 Savannah Street SE Apt #2, Washington, DC": null,
+  "30 Kennedy Street NW Washington, 20011, Washington, DC": {
+    "lat": 38.9563988,
+    "lng": -77.0113246
   }
 }
